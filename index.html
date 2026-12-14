@@ -413,7 +413,8 @@
   @media (max-width: 768px) {
     /* prevent horizontal scroll globally */
     body { overflow-x: hidden; max-width: 100vw; }
-    * { max-width: 100%; }
+    img, video, iframe, table, pre, code { max-width: 100%; }
+    .wrap, .container, section, header, footer, div:not([class*="hero-photo"]):not([class*="hbc"]):not([class*="pkg-popular"]):not([class*="dot"]):not([class*="ticker"]) { max-width: 100%; }
 
     /* ticker: condense on mobile */
     .ticker-item { font-size: 12px; }
@@ -521,7 +522,7 @@
 
 <!-- HEADER -->
 <header class="header" role="banner">
-  <a href="#" class="logo">
+  <a href="/" class="logo" aria-label="SparkTech Renewable — Home">
     <div class="logo-bolt">⚡</div>
     <div class="logo-text">
       <strong>SparkTech</strong>
@@ -1128,7 +1129,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 SparkTech Renewable. Shop B 354, Alaba International Market, Opposite First Bank, Lagos. Built by <a href="#" title="Voltariq Studio">Seyi — Voltariq Studio</a>.</p>
+      <p>© 2026 SparkTech Renewable. Shop B 354, Alaba International Market, Opposite First Bank, Lagos. Built by <span style="color:var(--green)">Seyi — Voltariq Studio</span>.</p>
       <p>
         <a href="#services">Services</a>
         <span style="margin:0 8px; color:#333;">|</span>
@@ -1150,12 +1151,18 @@
 <script>
 function submitQuote(e) {
   e.preventDefault();
-  var name = document.getElementById('q_name').value.trim();
-  var phone = document.getElementById('q_phone').value.trim();
+
+  var name     = document.getElementById('q_name').value.trim();
+  var phone    = document.getElementById('q_phone').value.trim();
   var location = document.getElementById('q_location').value.trim();
-  var pkg = document.getElementById('q_package').value;
-  var type = document.getElementById('q_type').value;
+  var pkg      = document.getElementById('q_package').value;
+  var type     = document.getElementById('q_type').value;
   var appliances = document.getElementById('q_appliances').value.trim();
+
+  if (!name || !phone) {
+    alert('Please enter your name and phone number.');
+    return;
+  }
 
   var msg = "Hello SparkTech, I want a quote!\n\n"
     + "Name: " + name + "\n"
@@ -1166,8 +1173,38 @@ function submitQuote(e) {
     + (appliances ? "Appliances: " + appliances + "\n" : "")
     + "\nPlease send me a quote. Thank you.";
 
-  window.open("https://wa.me/2349031273466?text=" + encodeURIComponent(msg), "_blank");
+  var waUrl = "https://wa.me/2349031273466?text=" + encodeURIComponent(msg);
+
+  // Show feedback before opening
+  var btn = e.target.querySelector('button[type="submit"]');
+  var origText = btn.textContent;
+  btn.textContent = 'Opening WhatsApp...';
+  btn.disabled = true;
+
+  // Try window.open first; fall back to location.href for mobile Safari
+  var opened = window.open(waUrl, '_blank');
+  if (!opened || opened.closed || typeof opened.closed === 'undefined') {
+    location.href = waUrl;
+  }
+
+  // Reset button after 3s
+  setTimeout(function() {
+    btn.textContent = origText;
+    btn.disabled = false;
+  }, 3000);
 }
+
+// Image fallback: replace broken images with a solid placeholder
+document.addEventListener('DOMContentLoaded', function() {
+  var imgs = document.querySelectorAll('img');
+  imgs.forEach(function(img) {
+    img.onerror = function() {
+      this.onerror = null;
+      this.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='450' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%231a1a1a'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%23C6FF00' font-family='system-ui' font-size='18' font-weight='700'%3ESparkTech Renewable%3C/text%3E%3C/svg%3E";
+      this.alt = "SparkTech Renewable — image unavailable";
+    };
+  });
+});
 </script>
 
 </body>
