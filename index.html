@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SparkTech Renewable – Solar, Inverter & Electrical, Alaba Lagos</title>
+<meta name="description" content="Solar installation, inverter & battery sales, house wiring, CCTV. Shop B 354, Alaba International Market, Lagos. Call 09031273466.">
+<style>
+  :root {
+    --black: #0a0a0a;
+    --white: #f4f4f4;
+    --green: #C6FF00;
+    --orange: #FF6B00;
+    --gray: #141414;
+    --gray2: #1e1e1e;
+    --muted: #777;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--black); color: var(--white); overflow-x: hidden; }
+
+  /* TOP BAR */
+  .top-bar {
+    background: #0d0d0d;
+    padding: 9px 24px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 6px;
+    font-size: 12.5px; color: #888;
+    border-bottom: 1px solid #1c1c1c;
+  }
+  .top-bar a { color: var(--green); text-decoration: none; font-weight: 600; }
+  .top-bar a:hover { text-decoration: underline; }
+  .top-bar .sep { margin: 0 10px; color: #333; }
+
+  /* HEADER */
+  .header {
+    position: sticky; top: 0; z-index: 1000;
+    background: rgba(10,10,10,0.97);
+    backdrop-filter: blur(14px);
+    border-bottom: 2px solid var(--green);
+    padding: 14px 28px;
+    display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  }
+  .logo { display: flex; align-items: center; gap: 11px; text-decoration: none; }
+  .logo-bolt {
+    width: 40px; height: 40px; background: var(--green);
+    border-radius: 8px; display: flex; align-items: center; justify-content: center;
+    font-size: 20px; flex-shrink: 0;
+  }
+  .logo-text strong { display: block; font-size: 19px; font-weight: 900; color: #fff; letter-spacing: -0.4px; line-height: 1.1; }
+  .logo-text small { font-size: 10.5px; color: var(--green); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; }
+  nav ul { display: flex; gap: 22px; list-style: none; }
+  nav ul a { color: #bbb; text-decoration: none; font-size: 14px; font-weight: 500; transition: color 0.2s; }
+  nav ul a:hover { color: var(--green); }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+    padding: 11px 22px; border-radius: 6px; font-weight: 700; font-size: 14px;
+    text-decoration: none; cursor: pointer; border: none;
+    transition: transform 0.15s, box-shadow 0.15s;
+    white-space: nowrap;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:active { transform: translateY(0); }
+  .btn-green { background: var(--green); color: #000; }
+  .btn-green:hover { box-shadow: 0 8px 28px rgba(198,255,0,0.35); }
+  .btn-orange { background: var(--orange); color: #fff; }
+  .btn-orange:hover { box-shadow: 0 8px 28px rgba(255,107,0,0.35); }
+  .btn-ghost { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.4); }
+  .btn-ghost:hover { background: rgba(255,255,255,0.08); }
+  .btn-dark { background: #111; color: #fff; border: 1px solid #333; }
+  .btn-sm { padding: 9px 18px; font-size: 13px; }
+
+  /* TICKER */
+  .ticker { background: var(--green); padding: 11px 0; overflow: hidden; }
+  .ticker-track { display: flex; gap: 60px; animation: tickerMove 22s linear infinite; white-space: nowrap; }
+  @keyframes tickerMove { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .ticker-item { font-size: 12.5px; font-weight: 800; color: #000; letter-spacing: 0.3px; }
+
+  /* HERO */
+  .hero {
+    min-height: 92vh;
+    display: grid; grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    position: relative;
+  }
+  .hero-left {
+    background: var(--black);
+    padding: 80px 48px 80px 60px;
+    display: flex; flex-direction: column; justify-content: center;
+    position: relative;
+  }
+  .hero-right {
+    position: relative; overflow: hidden;
+  }
+  .hero-right img {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+    filter: brightness(0.75);
+  }
+  .hero-right-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to right, var(--black) 0%, transparent 40%);
+  }
+  .hero-pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(198,255,0,0.1); border: 1px solid rgba(198,255,0,0.25);
+    padding: 5px 14px; border-radius: 100px;
+    font-size: 11.5px; font-weight: 700; color: var(--green);
+    text-transform: uppercase; letter-spacing: 1.5px;
+    margin-bottom: 22px; width: fit-content;
+  }
+  .hero-pill .dot { width: 7px; height: 7px; background: var(--green); border-radius: 50%; animation: blink 2s infinite; }
+  @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+  .hero h1 {
+    font-size: clamp(40px, 5.5vw, 70px);
+    font-weight: 900; line-height: 1.0; letter-spacing: -2px;
+    color: #fff; margin-bottom: 22px;
+  }
+  .hero h1 em { color: var(--green); font-style: normal; }
+  .hero-sub {
+    font-size: 17px; color: #999; line-height: 1.65;
+    margin-bottom: 36px; max-width: 440px;
+  }
+  .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero-stats {
+    display: flex; gap: 32px; margin-top: 44px;
+    padding-top: 32px; border-top: 1px solid #1e1e1e;
+  }
+  .hero-stat-item {}
+  .hero-stat-num { font-size: 30px; font-weight: 900; color: var(--green); line-height: 1; }
+  .hero-stat-num.orange { color: var(--orange); }
+  .hero-stat-label { font-size: 12px; color: #666; margin-top: 4px; }
+  /* Photo strip in hero on desktop */
+  .hero-photo-badges {
+    position: absolute; bottom: 32px; left: 32px; right: 32px;
+    display: flex; gap: 10px;
+  }
+  .hero-badge-card {
+    background: rgba(10,10,10,0.88);
+    border: 1px solid rgba(198,255,0,0.3);
+    border-radius: 10px;
+    padding: 12px 16px;
+    backdrop-filter: blur(8px);
+    flex: 1;
+  }
+  .hbc-num { font-size: 22px; font-weight: 900; color: var(--green); line-height: 1; }
+  .hbc-label { font-size: 11px; color: #aaa; margin-top: 3px; }
+
+  /* PHOTO BAND */
+  .photo-band {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    height: 320px; overflow: hidden;
+  }
+  .photo-band-item { overflow: hidden; position: relative; }
+  .photo-band-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s; }
+  .photo-band-item:hover img { transform: scale(1.05); }
+  .photo-band-label {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    padding: 20px 18px 14px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    font-size: 13px; font-weight: 700; color: #fff;
+  }
+
+  /* STATS ROW */
+  .stats-row {
+    background: var(--gray2);
+    border-top: 1px solid #252525; border-bottom: 1px solid #252525;
+    padding: 36px 28px;
+  }
+  .stats-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .stat-box { text-align: center; }
+  .stat-box-num { font-size: 44px; font-weight: 900; color: var(--green); line-height: 1; }
+  .stat-box-label { font-size: 13px; color: #777; margin-top: 6px; }
+
+  /* SECTION */
+  .sec { padding: 86px 28px; }
+  .sec-dark { background: var(--black); }
+  .sec-light { background: var(--white); color: #111; }
+  .sec-off { background: #0c0c0c; }
+  .wrap { max-width: 1100px; margin: 0 auto; width: 100%; }
+  .sec-eyebrow { font-size: 11px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: var(--green); margin-bottom: 10px; }
+  .sec-eyebrow.orange { color: var(--orange); }
+  .sec-heading {
+    font-size: clamp(28px, 3.8vw, 50px);
+    font-weight: 900; line-height: 1.1; letter-spacing: -1px; margin-bottom: 14px;
+  }
+  .sec-heading .g { color: var(--green); }
+  .sec-heading .o { color: var(--orange); }
+  .sec-body { font-size: 16px; color: #666; line-height: 1.65; max-width: 540px; margin-bottom: 52px; }
+  .sec-body.onblack { color: #999; }
+
+  /* SERVICES */
+  .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+  .svc-card {
+    position: relative; overflow: hidden;
+    aspect-ratio: 4/3;
+    cursor: default;
+  }
+  .svc-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s; filter: brightness(0.55); }
+  .svc-card:hover img { transform: scale(1.06); filter: brightness(0.4); }
+  .svc-overlay {
+    position: absolute; inset: 0;
+    padding: 24px 22px;
+    display: flex; flex-direction: column; justify-content: flex-end;
+  }
+  .svc-tag {
+    display: inline-block; margin-bottom: 10px;
+    padding: 3px 10px; border-radius: 100px;
+    background: var(--green); color: #000;
+    font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px;
+    width: fit-content;
+  }
+  .svc-tag.orange { background: var(--orange); color: #fff; }
+  .svc-card h3 { font-size: 20px; font-weight: 800; color: #fff; margin-bottom: 7px; }
+  .svc-card p { font-size: 13px; color: rgba(255,255,255,0.75); line-height: 1.55; }
+
+  /* PACKAGES */
+  .pkg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: start; }
+  .pkg-card {
+    background: var(--gray2); border: 1px solid #252525;
+    border-radius: 18px; padding: 34px 26px;
+    position: relative; transition: transform 0.25s;
+  }
+  .pkg-card:hover { transform: translateY(-5px); }
+  .pkg-card.featured {
+    background: #0c1300; border: 2px solid var(--green);
+    box-shadow: 0 0 48px rgba(198,255,0,0.12);
+    transform: translateY(-8px);
+  }
+  .pkg-card.featured:hover { transform: translateY(-13px); }
+  .pkg-popular {
+    position: absolute; top: -13px; left: 50%; transform: translateX(-50%);
+    background: var(--green); color: #000;
+    font-size: 10.5px; font-weight: 900; padding: 4px 16px;
+    border-radius: 100px; text-transform: uppercase; letter-spacing: 1.5px; white-space: nowrap;
+  }
+  .pkg-tier { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: var(--muted); margin-bottom: 7px; }
+  .pkg-name { font-size: 22px; font-weight: 900; color: #fff; margin-bottom: 5px; }
+  .pkg-kva { font-size: 46px; font-weight: 900; color: var(--orange); line-height: 1; margin-bottom: 5px; }
+  .pkg-kva span { font-size: 16px; color: #888; }
+  .pkg-desc { font-size: 14px; color: #888; margin-bottom: 22px; line-height: 1.5; }
+  .pkg-list { list-style: none; margin-bottom: 26px; }
+  .pkg-list li {
+    font-size: 14px; color: #ccc; padding: 8px 0;
+    border-bottom: 1px solid #1e1e1e;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .pkg-list li:last-child { border-bottom: none; }
+  .pkg-list .ck { color: var(--green); font-weight: 900; }
+  .pkg-card.featured .pkg-list li { border-bottom-color: rgba(198,255,0,0.08); }
+
+  /* WHY US */
+  .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .why-card {
+    background: #fff; border: 1px solid #e5e5e5;
+    border-radius: 16px; padding: 34px 26px;
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+  .why-card:hover { transform: translateY(-5px); box-shadow: 0 16px 48px rgba(0,0,0,0.1); }
+  .why-num {
+    font-size: 48px; font-weight: 900; color: var(--green);
+    line-height: 1; margin-bottom: 14px; opacity: 0.5;
+  }
+  .why-card h3 { font-size: 19px; font-weight: 800; color: #111; margin-bottom: 10px; }
+  .why-card p { font-size: 14px; color: #555; line-height: 1.65; }
+
+  /* HOW IT WORKS */
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
+  .step { text-align: center; }
+  .step-circle {
+    width: 68px; height: 68px; border: 2px solid var(--green);
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    font-size: 24px; font-weight: 900; color: var(--green);
+    margin: 0 auto 18px; background: var(--black); position: relative; z-index: 1;
+  }
+  .step h3 { font-size: 18px; font-weight: 800; color: #fff; margin-bottom: 10px; }
+  .step p { font-size: 14px; color: #888; line-height: 1.6; }
+
+  /* TESTIMONIALS */
+  .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .testi-card {
+    background: #fff; border: 1px solid #e8e8e8;
+    border-radius: 14px; padding: 26px 22px;
+    position: relative;
+  }
+  .testi-stars { color: var(--orange); font-size: 13.5px; letter-spacing: 2px; margin-bottom: 14px; }
+  .testi-text { font-size: 14.5px; color: #2a2a2a; line-height: 1.72; margin-bottom: 18px; font-style: italic; }
+  .testi-author { display: flex; align-items: center; gap: 11px; }
+  .testi-initials {
+    width: 42px; height: 42px; border-radius: 50%;
+    background: var(--black); color: var(--green);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 15px; font-weight: 900; flex-shrink: 0;
+  }
+  .testi-name { font-size: 14px; font-weight: 700; color: #111; }
+  .testi-loc { font-size: 11.5px; color: #888; }
+
+  /* QUOTE SECTION */
+  .quote-sec { background: var(--black); padding: 86px 28px; }
+  .quote-wrap {
+    max-width: 620px; margin: 0 auto;
+    background: var(--gray2); border: 1px solid #252525;
+    border-radius: 20px; padding: 46px 38px; position: relative; overflow: hidden;
+  }
+  .quote-wrap::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, var(--green), var(--orange));
+  }
+  .quote-wrap h2 { font-size: 28px; font-weight: 900; margin-bottom: 6px; }
+  .quote-wrap > p { font-size: 14.5px; color: #888; margin-bottom: 28px; }
+  .frow { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .fg { margin-bottom: 16px; }
+  .fg label { display: block; font-size: 11px; font-weight: 700; color: #999; margin-bottom: 7px; text-transform: uppercase; letter-spacing: 1px; }
+  .fg input, .fg select, .fg textarea {
+    width: 100%; background: var(--black); border: 1px solid #2e2e2e;
+    border-radius: 7px; padding: 13px 15px; color: #fff;
+    font-size: 14.5px; font-family: inherit; outline: none; transition: border-color 0.2s;
+  }
+  .fg input:focus, .fg select:focus, .fg textarea:focus { border-color: var(--green); }
+  .fg select option { background: #111; }
+  .fg textarea { resize: vertical; min-height: 90px; }
+
+  /* CONTACT */
+  .contact-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+  .contact-left h2 { font-size: 34px; font-weight: 900; color: #111; margin-bottom: 18px; }
+  .citem { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 26px; }
+  .citem-icon {
+    width: 44px; height: 44px; background: #111; border-radius: 9px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; flex-shrink: 0;
+  }
+  .citem-body strong { display: block; font-size: 13px; font-weight: 700; color: #111; margin-bottom: 4px; }
+  .citem-body a { color: #333; text-decoration: none; font-size: 15px; display: block; }
+  .citem-body a:hover { text-decoration: underline; }
+  .citem-body span { font-size: 15px; color: #444; }
+  .cta-stack { display: flex; flex-direction: column; gap: 11px; }
+  .cta-btn {
+    display: flex; align-items: center; gap: 13px;
+    padding: 15px 18px; border-radius: 9px; text-decoration: none;
+    font-weight: 700; font-size: 15px; transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .cta-btn:hover { transform: translateX(4px); }
+  .cta-btn.wa { background: #25D366; color: #fff; }
+  .cta-btn.wa:hover { box-shadow: 0 6px 20px rgba(37,211,102,0.3); }
+  .cta-btn.call { background: #111; color: #fff; }
+  .cta-btn.call:hover { box-shadow: 0 6px 20px rgba(0,0,0,0.3); }
+  .cta-btn.mail { background: var(--orange); color: #fff; }
+  .cta-btn.mail:hover { box-shadow: 0 6px 20px rgba(255,107,0,0.3); }
+  .cta-btn-label { line-height: 1.25; }
+  .cta-btn-label small { display: block; font-size: 11.5px; font-weight: 400; opacity: 0.75; }
+
+  /* FOOTER */
+  .footer { background: #060606; border-top: 1px solid #161616; padding: 56px 28px 28px; }
+  .footer-wrap { max-width: 1100px; margin: 0 auto; }
+  .footer-cols { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 44px; margin-bottom: 44px; }
+  .footer-brand p { font-size: 13.5px; color: #555; line-height: 1.72; margin: 14px 0 18px; max-width: 270px; }
+  .fcol h4 { font-size: 11.5px; font-weight: 700; color: var(--green); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 14px; }
+  .fcol ul { list-style: none; }
+  .fcol ul li { margin-bottom: 9px; }
+  .fcol ul li a { color: #555; text-decoration: none; font-size: 13.5px; transition: color 0.2s; }
+  .fcol ul li a:hover { color: var(--white); }
+  .footer-bottom {
+    border-top: 1px solid #161616; padding-top: 24px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 10px;
+  }
+  .footer-bottom p { font-size: 12.5px; color: #3a3a3a; }
+  .footer-bottom a { color: var(--green); text-decoration: none; }
+  .footer-bottom a:hover { text-decoration: underline; }
+
+  /* FLOATING WHATSAPP */
+  .wa-fab {
+    position: fixed; bottom: 26px; right: 26px; z-index: 9999;
+    width: 58px; height: 58px; background: #25D366; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 6px 28px rgba(37,211,102,0.45);
+    text-decoration: none;
+    animation: wafloat 3.5s ease-in-out infinite;
+    transition: transform 0.2s;
+  }
+  .wa-fab:hover { transform: scale(1.1); animation: none; box-shadow: 0 10px 40px rgba(37,211,102,0.6); }
+  @keyframes wafloat { 0%,100%{transform:scale(1) translateY(0)} 50%{transform:scale(1.06) translateY(-3px)} }
+  .wa-fab svg { width: 30px; height: 30px; }
+
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-right { height: 340px; }
+    .hero-left { padding: 60px 36px; }
+    .pkg-grid, .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .pkg-card.featured { transform: none; }
+    .footer-cols { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 768px) {
+    .top-bar { font-size: 11.5px; justify-content: center; text-align: center; }
+    nav { display: none; }
+    .hero-left { padding: 48px 24px 44px; }
+    .hero-btns { flex-direction: column; }
+    .hero-btns .btn { width: 100%; text-align: center; }
+    .hero-stats { flex-wrap: wrap; gap: 20px; }
+    .hero-photo-badges { flex-direction: column; gap: 8px; }
+    .photo-band { grid-template-columns: 1fr; height: auto; }
+    .photo-band-item { height: 220px; }
+    .stats-inner, .pkg-grid, .services-grid, .why-grid, .steps, .testi-grid, .contact-wrap, .footer-cols { grid-template-columns: 1fr; }
+    .quote-wrap { padding: 30px 22px; }
+    .frow { grid-template-columns: 1fr; }
+    .header { padding: 12px 18px; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <span>Shop B 354, Alaba International Market, Opposite First Bank, Lagos</span>
+  <span>
+    <a href="tel:+2349031273466">09031273466</a>
+    <span class="sep">|</span>
+    <a href="tel:+2349113075871">09113075871</a>
+    <span class="sep">|</span>
+    <a href="mailto:sparktechrenewable@gmail.com">sparktechrenewable@gmail.com</a>
+  </span>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <a href="#" class="logo">
+    <div class="logo-bolt">⚡</div>
+    <div class="logo-text">
+      <strong>SparkTech</strong>
+      <small>Renewable Energy</small>
+    </div>
+  </a>
+  <nav>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#why-us">Why Us</a></li>
+      <li><a href="#how">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <a href="tel:+2349031273466" class="btn btn-green btn-sm">Call Now</a>
+</header>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span class="ticker-item">Genuine Solar Panels &nbsp;—</span>
+    <span class="ticker-item">No Fake Batteries, Ever &nbsp;—</span>
+    <span class="ticker-item">Installed in 2–3 Days &nbsp;—</span>
+    <span class="ticker-item">Full Warranty on Every Job &nbsp;—</span>
+    <span class="ticker-item">After-Sales Support &nbsp;—</span>
+    <span class="ticker-item">500+ Lagos Homes Powered &nbsp;—</span>
+    <span class="ticker-item">Shop B 354, Alaba International Market &nbsp;—</span>
+    <span class="ticker-item">Genuine Solar Panels &nbsp;—</span>
+    <span class="ticker-item">No Fake Batteries, Ever &nbsp;—</span>
+    <span class="ticker-item">Installed in 2–3 Days &nbsp;—</span>
+    <span class="ticker-item">Full Warranty on Every Job &nbsp;—</span>
+    <span class="ticker-item">After-Sales Support &nbsp;—</span>
+    <span class="ticker-item">500+ Lagos Homes Powered &nbsp;—</span>
+    <span class="ticker-item">Shop B 354, Alaba International Market &nbsp;—</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-pill"><span class="dot"></span> Alaba's Trusted Solar Team</div>
+    <h1>POWER THAT<br><em>NEVER FAILS</em><br>YOU.</h1>
+    <p class="hero-sub">
+      Solar installation, inverter & battery sales, house wiring and electrical repairs.
+      We use genuine materials only — no fake panels, no bad batteries.
+      Call us today from Alaba Market.
+    </p>
+    <div class="hero-btns">
+      <a href="tel:+2349031273466" class="btn btn-green">Call Now — 09031273466</a>
+      <a href="https://wa.me/2349031273466?text=Hello SparkTech, I want a quote" target="_blank" rel="noopener noreferrer" class="btn btn-orange">WhatsApp Us</a>
+      <a href="#quote" class="btn btn-ghost">Get Free Quote</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat-item">
+        <div class="hero-stat-num">500+</div>
+        <div class="hero-stat-label">Homes Powered</div>
+      </div>
+      <div class="hero-stat-item">
+        <div class="hero-stat-num orange">2–3</div>
+        <div class="hero-stat-label">Days to Install</div>
+      </div>
+      <div class="hero-stat-item">
+        <div class="hero-stat-num">100%</div>
+        <div class="hero-stat-label">Genuine Materials</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img
+      src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1200"
+      alt="Solar panels installed on a residential roof in Lagos"
+      loading="eager"
+    >
+    <div class="hero-right-overlay"></div>
+    <div class="hero-photo-badges">
+      <div class="hero-badge-card">
+        <div class="hbc-num">500+</div>
+        <div class="hbc-label">Jobs Done in Lagos</div>
+      </div>
+      <div class="hero-badge-card">
+        <div class="hbc-num" style="color:var(--orange)">2–3 Days</div>
+        <div class="hbc-label">Average Install Time</div>
+      </div>
+      <div class="hero-badge-card">
+        <div class="hbc-num">Warranty</div>
+        <div class="hbc-label">Every Install Covered</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO BAND -->
+<div class="photo-band">
+  <div class="photo-band-item">
+    <img
+      src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1200"
+      alt="SparkTech electrician working on solar installation"
+      loading="lazy"
+    >
+    <div class="photo-band-label">Our team at work</div>
+  </div>
+  <div class="photo-band-item">
+    <img
+      src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=1200"
+      alt="Close-up of solar panels"
+      loading="lazy"
+    >
+    <div class="photo-band-label">Genuine solar panels</div>
+  </div>
+  <div class="photo-band-item">
+    <img
+      src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=1200"
+      alt="Battery and inverter system"
+      loading="lazy"
+    >
+    <div class="photo-band-label">Real inverter & battery systems</div>
+  </div>
+</div>
+
+<!-- STATS ROW -->
+<div class="stats-row">
+  <div class="stats-inner">
+    <div class="stat-box">
+      <div class="stat-box-num">500+</div>
+      <div class="stat-box-label">Homes & Businesses Powered</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-box-num">2–3</div>
+      <div class="stat-box-label">Days Average Install Time</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-box-num">100%</div>
+      <div class="stat-box-label">Genuine Materials, Every Job</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-box-num">24/7</div>
+      <div class="stat-box-label">After-Sales Support</div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="sec sec-dark" id="services">
+  <div class="wrap">
+    <div class="sec-eyebrow">What We Do</div>
+    <h2 class="sec-heading">Six Services.<br><span class="g">One Team You Can Trust.</span></h2>
+    <p class="sec-body onblack">
+      From your roof to your sockets, we handle it all. No generator noise, no fake parts, no excuses.
+    </p>
+    <div class="services-grid">
+      <div class="svc-card">
+        <img
+          src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"
+          alt="Solar panel installation on a Lagos home"
+          loading="lazy"
+        >
+        <div class="svc-overlay">
+          <span class="svc-tag">Most Popular</span>
+          <h3>Solar Installation</h3>
+          <p>Full panel system designed and installed for your home. We size it right and don't cut corners.</p>
+        </div>
+      </div>
+      <div class="svc-card">
+        <img
+          src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=800"
+          alt="Inverter and battery system for home"
+          loading="lazy"
+        >
+        <div class="svc-overlay">
+          <span class="svc-tag orange">Genuine Only</span>
+          <h3>Inverter & Battery Sales</h3>
+          <p>We only sell real, tested batteries. We've seen the fakes in this market — ours are not them.</p>
+        </div>
+      </div>
+      <div class="svc-card">
+        <img
+          src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=800"
+          alt="Electrician doing house wiring"
+          loading="lazy"
+        >
+        <div class="svc-overlay">
+          <span class="svc-tag">Residential</span>
+          <h3>House Wiring</h3>
+          <p>New builds and rewiring jobs. Done cleanly, done safely. We don't leave a mess.</p>
+        </div>
+      </div>
+      <div class="svc-card">
+        <img
+          src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800"
+          alt="Electrician repairing electrical fault"
+          loading="lazy"
+        >
+        <div class="svc-overlay">
+          <span class="svc-tag orange">Fast Response</span>
+          <h3>Electrical Repairs</h3>
+          <p>Tripping breakers, dead sockets, failed boards. We come, we find it, we fix it.</p>
+        </div>
+      </div>
+      <div class="svc-card">
+        <img
+          src="https://images.unsplash.com/photo-1577948000111-9c970dfe3743?w=800"
+          alt="CCTV and electrical wiring in Lagos"
+          loading="lazy"
+        >
+        <div class="svc-overlay">
+          <span class="svc-tag">Security</span>
+          <h3>CCTV Wiring</h3>
+          <p>Clean cable runs, hidden conduits. Your cameras wired properly by people who care.</p>
+        </div>
+      </div>
+      <div class="svc-card">
+        <img
+          src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800"
+          alt="Solar panel maintenance check"
+          loading="lazy"
+        >
+        <div class="svc-overlay">
+          <span class="svc-tag">Ongoing</span>
+          <h3>Maintenance</h3>
+          <p>Regular checks to keep your solar running at full power. We come back — we don't disappear after install.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="sec sec-light" id="packages">
+  <div class="wrap">
+    <div class="sec-eyebrow orange">Solar Packages</div>
+    <h2 class="sec-heading" style="color:#111">Pick Your Power.<br><span class="o">Three Packages, All Genuine.</span></h2>
+    <p class="sec-body">
+      No generator noise. No NEPA anxiety. Every package comes with real batteries and a full warranty.
+    </p>
+    <div class="pkg-grid">
+
+      <div class="pkg-card">
+        <div class="pkg-tier">Starter</div>
+        <div class="pkg-name">Basic Package</div>
+        <div class="pkg-kva">1.5 <span>KVA</span></div>
+        <div class="pkg-desc">Lights, fans, TV and phone charging. Good for a small flat or single room self-con.</div>
+        <ul class="pkg-list">
+          <li><span class="ck">✓</span> Lights & ceiling fans</li>
+          <li><span class="ck">✓</span> TV & decoder</li>
+          <li><span class="ck">✓</span> Phone & device charging</li>
+          <li><span class="ck">✓</span> Genuine battery</li>
+          <li><span class="ck">✓</span> Warranty included</li>
+        </ul>
+        <a href="https://wa.me/2349031273466?text=Hello SparkTech, I want a quote for the 1.5KVA Basic Package" target="_blank" rel="noopener noreferrer" class="btn btn-dark" style="width:100%; justify-content:center; border-radius:8px; padding:14px;">Ask for a Quote</a>
+      </div>
+
+      <div class="pkg-card featured">
+        <div class="pkg-popular">Most Popular</div>
+        <div class="pkg-tier" style="color:rgba(198,255,0,0.5)">Best Value</div>
+        <div class="pkg-name">Family Package</div>
+        <div class="pkg-kva">3.5 <span>KVA</span></div>
+        <div class="pkg-desc">The one most Lagos families choose. Fridge, pump, all lights, fans, TV — no more generator noise.</div>
+        <ul class="pkg-list">
+          <li><span class="ck">✓</span> Everything in Basic</li>
+          <li><span class="ck">✓</span> Refrigerator</li>
+          <li><span class="ck">✓</span> Water pump / borehole</li>
+          <li><span class="ck">✓</span> Full house lighting</li>
+          <li><span class="ck">✓</span> Extended warranty</li>
+        </ul>
+        <a href="https://wa.me/2349031273466?text=Hello SparkTech, I want a quote for the 3.5KVA Family Package" target="_blank" rel="noopener noreferrer" class="btn btn-green" style="width:100%; justify-content:center; border-radius:8px; padding:14px;">Ask for a Quote</a>
+      </div>
+
+      <div class="pkg-card">
+        <div class="pkg-tier">Heavy Duty</div>
+        <div class="pkg-name">Premium Package</div>
+        <div class="pkg-kva">5+ <span>KVA</span></div>
+        <div class="pkg-desc">Full house plus AC. Big homes, offices, shops that need serious power all day and all night.</div>
+        <ul class="pkg-list">
+          <li><span class="ck">✓</span> Everything in Family</li>
+          <li><span class="ck">✓</span> Air conditioning</li>
+          <li><span class="ck">✓</span> Large home or office</li>
+          <li><span class="ck">✓</span> Custom system design</li>
+          <li><span class="ck">✓</span> Priority support</li>
+        </ul>
+        <a href="https://wa.me/2349031273466?text=Hello SparkTech, I want a quote for the 5KVA+ Premium Package" target="_blank" rel="noopener noreferrer" class="btn btn-orange" style="width:100%; justify-content:center; border-radius:8px; padding:14px;">Ask for a Quote</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="sec sec-light" id="why-us">
+  <div class="wrap">
+    <div class="sec-eyebrow orange">Why SparkTech</div>
+    <h2 class="sec-heading" style="color:#111">We've Been in Alaba.<br><span class="o">We Know This Market.</span></h2>
+    <p class="sec-body">
+      A lot of people in Alaba sell solar. We're one of the few who back it up.
+    </p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-num">01</div>
+        <h3>No Fake Materials</h3>
+        <p>We buy direct from verified suppliers. The batteries we sell are the same ones we install in our own family homes. If it's not genuine, we don't stock it.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-num">02</div>
+        <h3>We Install in 2–3 Days</h3>
+        <p>Our guys show up on time. Survey today, install in 2–3 days. No weeks of waiting. No money collected and disappear. That is not how we work.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-num">03</div>
+        <h3>We Come Back After</h3>
+        <p>Your warranty is real. If anything goes wrong after installation, we come back. Our number stays the same. We don't change line after collecting your money.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="sec sec-off" id="how">
+  <div class="wrap">
+    <div class="sec-eyebrow">The Process</div>
+    <h2 class="sec-heading">From Call to <span class="g">Constant Power.</span></h2>
+    <p class="sec-body onblack">Three simple steps. No surprises, no hidden charges.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-circle">1</div>
+        <h3>Call or WhatsApp Us</h3>
+        <p>Tell us your house size, what appliances you want to run and your budget. We'll come out for a free survey at no charge.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle">2</div>
+        <h3>We Install in 2–3 Days</h3>
+        <p>Our team arrives with everything. We install cleanly, test every connection and hand over a fully working system.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle">3</div>
+        <h3>No More Generator Noise</h3>
+        <p>Your power is running. We show you how to monitor your system and our line stays open for any support you need.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec sec-light">
+  <div class="wrap">
+    <div class="sec-eyebrow orange">What Customers Say</div>
+    <h2 class="sec-heading" style="color:#111">Real People.<br><span class="o">Real Reviews.</span></h2>
+    <p class="sec-body">These are actual customers from across Lagos.</p>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"I had a bad experience before with another solar company in Alaba — fake batteries that died in four months. SparkTech came, showed me the product, explained everything and installed in two days. It's been eight months now. Nothing has failed. These people are genuine."</p>
+        <div class="testi-author">
+          <div class="testi-initials">CO</div>
+          <div>
+            <div class="testi-name">Mr. Chukwuemeka Obi</div>
+            <div class="testi-loc">Festac Town, Lagos</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"My shop in Alaba used to depend on a generator. The noise, the fuel cost — it was eating me. SparkTech did the 3.5KVA for my shop and I haven't bought fuel in three months. I told all my neighbours to call them."</p>
+        <div class="testi-author">
+          <div class="testi-initials">AT</div>
+          <div>
+            <div class="testi-name">Mrs. Abiodun Taiwo</div>
+            <div class="testi-loc">Alaba Int'l Market, Lagos</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Engineer Seun came personally to check the installation two weeks after. I didn't even ask him to come back — he just called and showed up. That kind of after-sales support is very rare in Lagos. I've referred four people already."</p>
+        <div class="testi-author">
+          <div class="testi-initials">TA</div>
+          <div>
+            <div class="testi-name">Engr. Taiwo Adeyemi</div>
+            <div class="testi-loc">Ikeja GRA, Lagos</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE FORM -->
+<section class="quote-sec" id="quote">
+  <div class="wrap">
+    <div class="sec-eyebrow" style="text-align:center; margin-bottom:8px;">Free Quote</div>
+    <h2 class="sec-heading" style="text-align:center; margin-bottom:36px;">Tell Us What You Need.<br><span class="g">We'll Send a Quote on WhatsApp.</span></h2>
+    <div class="quote-wrap">
+      <h2>Get Your Free Quote</h2>
+      <p>Fill this in and we'll send your quote via WhatsApp within a few hours. No spam, no calls you didn't ask for.</p>
+      <form id="quoteForm" onsubmit="submitQuote(event)">
+        <div class="frow">
+          <div class="fg">
+            <label>Your Name</label>
+            <input type="text" id="q_name" placeholder="e.g. Emeka Okafor" required>
+          </div>
+          <div class="fg">
+            <label>Phone Number</label>
+            <input type="tel" id="q_phone" placeholder="e.g. 08012345678" required>
+          </div>
+        </div>
+        <div class="fg">
+          <label>Your Location / Area</label>
+          <input type="text" id="q_location" placeholder="e.g. Festac, Surulere, Ikeja..." required>
+        </div>
+        <div class="frow">
+          <div class="fg">
+            <label>Package You're Looking At</label>
+            <select id="q_package">
+              <option value="Not sure — need advice">Not sure yet — need advice</option>
+              <option value="1.5KVA Basic Package">1.5KVA Basic — Lights, fans, TV</option>
+              <option value="3.5KVA Family Package">3.5KVA Family — Fridge, pump, full home</option>
+              <option value="5KVA+ Premium Package">5KVA+ Premium — Full house + AC</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label>Property Type</label>
+            <select id="q_type">
+              <option value="Residential home">Residential Home</option>
+              <option value="Business or shop">Business / Shop</option>
+              <option value="Office">Office</option>
+              <option value="New building">New Building</option>
+            </select>
+          </div>
+        </div>
+        <div class="fg">
+          <label>Key Appliances to Power (optional)</label>
+          <textarea id="q_appliances" placeholder="e.g. 1 AC, fridge, 10 bulbs, water pump, TV..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-green" style="width:100%; padding:16px; font-size:15px; border-radius:8px; margin-top:4px;">
+          Send Quote Request on WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec sec-light" id="contact">
+  <div class="wrap">
+    <div class="contact-wrap">
+      <div class="contact-left">
+        <div class="sec-eyebrow orange">Find Us</div>
+        <h2>We're Right Here<br>in <span style="color:var(--orange)">Alaba Market.</span></h2>
+        <div class="citem">
+          <div class="citem-icon">📍</div>
+          <div class="citem-body">
+            <strong>Our Shop</strong>
+            <span>Shop B 354, Alaba International Market,<br>Opposite First Bank, Lagos</span>
+          </div>
+        </div>
+        <div class="citem">
+          <div class="citem-icon">📞</div>
+          <div class="citem-body">
+            <strong>Call Us (Two Lines)</strong>
+            <a href="tel:+2349031273466">09031273466</a>
+            <a href="tel:+2349113075871">09113075871</a>
+          </div>
+        </div>
+        <div class="citem">
+          <div class="citem-icon">✉️</div>
+          <div class="citem-body">
+            <strong>Email</strong>
+            <a href="mailto:sparktechrenewable@gmail.com">sparktechrenewable@gmail.com</a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="cta-stack">
+          <a href="https://wa.me/2349031273466?text=Hello SparkTech, I want a quote" target="_blank" rel="noopener noreferrer" class="cta-btn wa">
+            <span style="font-size:22px;">💬</span>
+            <span class="cta-btn-label">
+              Chat on WhatsApp
+              <small>09031273466 — Fastest response</small>
+            </span>
+          </a>
+          <a href="tel:+2349031273466" class="cta-btn call">
+            <span style="font-size:22px;">📞</span>
+            <span class="cta-btn-label">
+              Call Line 1
+              <small>09031273466</small>
+            </span>
+          </a>
+          <a href="tel:+2349113075871" class="cta-btn call">
+            <span style="font-size:22px;">📞</span>
+            <span class="cta-btn-label">
+              Call Line 2
+              <small>09113075871</small>
+            </span>
+          </a>
+          <a href="mailto:sparktechrenewable@gmail.com" class="cta-btn mail">
+            <span style="font-size:22px;">✉️</span>
+            <span class="cta-btn-label">
+              Email Us
+              <small>sparktechrenewable@gmail.com</small>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-wrap">
+    <div class="footer-cols">
+      <div class="footer-brand">
+        <div class="logo" style="display:inline-flex;">
+          <div class="logo-bolt" style="width:34px;height:34px;font-size:17px;">⚡</div>
+          <div class="logo-text" style="margin-left:10px;">
+            <strong style="font-size:17px;">SparkTech</strong>
+            <small>Renewable Energy</small>
+          </div>
+        </div>
+        <p>Solar installation, inverter & battery sales, house wiring and electrical repairs in Lagos. Shop B 354, Alaba International Market, Opposite First Bank.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="https://wa.me/2349031273466?text=Hello SparkTech, I want a quote" target="_blank" rel="noopener noreferrer" class="btn btn-green btn-sm">WhatsApp</a>
+          <a href="#quote" class="btn btn-dark btn-sm">Free Quote</a>
+        </div>
+      </div>
+      <div class="fcol">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Solar Installation</a></li>
+          <li><a href="#services">Inverter & Battery Sales</a></li>
+          <li><a href="#services">House Wiring</a></li>
+          <li><a href="#services">Electrical Repairs</a></li>
+          <li><a href="#services">CCTV Wiring</a></li>
+          <li><a href="#services">Maintenance</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h4>Packages</h4>
+        <ul>
+          <li><a href="#packages">1.5KVA Basic</a></li>
+          <li><a href="#packages">3.5KVA Family</a></li>
+          <li><a href="#packages">5KVA+ Premium</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+2349031273466">09031273466</a></li>
+          <li><a href="tel:+2349113075871">09113075871</a></li>
+          <li><a href="mailto:sparktechrenewable@gmail.com">Email Us</a></li>
+          <li><a href="#quote">Free Quote</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 SparkTech Renewable. Shop B 354, Alaba International Market, Opposite First Bank, Lagos.</p>
+      <p>Built by <a href="#" title="Voltariq Studio">Seyi — Voltariq Studio</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/2349031273466?text=Hello SparkTech, I want a quote" target="_blank" rel="noopener noreferrer" class="wa-fab" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<script>
+function submitQuote(e) {
+  e.preventDefault();
+  var name = document.getElementById('q_name').value.trim();
+  var phone = document.getElementById('q_phone').value.trim();
+  var location = document.getElementById('q_location').value.trim();
+  var pkg = document.getElementById('q_package').value;
+  var type = document.getElementById('q_type').value;
+  var appliances = document.getElementById('q_appliances').value.trim();
+
+  var msg = "Hello SparkTech, I want a quote!\n\n"
+    + "Name: " + name + "\n"
+    + "Phone: " + phone + "\n"
+    + "Location: " + location + "\n"
+    + "Package: " + pkg + "\n"
+    + "Property: " + type + "\n"
+    + (appliances ? "Appliances: " + appliances + "\n" : "")
+    + "\nPlease send me a quote. Thank you.";
+
+  window.open("https://wa.me/2349031273466?text=" + encodeURIComponent(msg), "_blank");
+}
+</script>
+
+</body>
+</html>
