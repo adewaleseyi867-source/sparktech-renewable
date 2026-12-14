@@ -399,7 +399,7 @@
   @keyframes wafloat { 0%,100%{transform:scale(1) translateY(0)} 50%{transform:scale(1.06) translateY(-3px)} }
   .wa-fab svg { width: 30px; height: 30px; }
 
-  /* RESPONSIVE */
+  /* RESPONSIVE — tablet */
   @media (max-width: 1024px) {
     .hero { grid-template-columns: 1fr; }
     .hero-right { height: 350px; min-height: 350px; }
@@ -408,21 +408,112 @@
     .pkg-card.featured { transform: none; }
     .footer-cols { grid-template-columns: 1fr 1fr; }
   }
+
+  /* RESPONSIVE — mobile */
   @media (max-width: 768px) {
-    .top-bar { font-size: 11.5px; justify-content: center; text-align: center; }
+    /* prevent horizontal scroll globally */
+    body { overflow-x: hidden; max-width: 100vw; }
+    * { max-width: 100%; }
+
+    /* ticker: condense on mobile */
+    .ticker-item { font-size: 12px; }
+
+    /* header: logo + call button only */
+    .header { padding: 11px 16px; gap: 10px; }
     nav { display: none; }
-    .hero-left { padding: 48px 24px 44px; }
-    .hero-btns { flex-direction: column; }
-    .hero-btns .btn { width: 100%; text-align: center; }
-    .hero-stats { flex-wrap: wrap; gap: 20px; }
+    .logo-text small { display: none; }
+
+    /* hero */
+    .hero-left {
+      padding: 44px 20px 40px;
+      text-align: center;
+      align-items: center;
+    }
+    .hero-pill { margin-left: auto; margin-right: auto; }
+    .hero h1 {
+      font-size: 32px;
+      line-height: 1.1;
+      letter-spacing: -1px;
+      text-align: center;
+    }
+    .hero-sub { text-align: center; font-size: 15px; margin-bottom: 28px; }
+    .hero-btns {
+      flex-direction: column;
+      width: 100%;
+      gap: 16px;
+    }
+    .hero-btns .btn {
+      width: 100%;
+      justify-content: center;
+      text-align: center;
+      height: 48px;
+      font-size: 15px;
+      padding: 0 20px;
+    }
+    .hero-stats {
+      flex-wrap: wrap; gap: 20px;
+      justify-content: center;
+      width: 100%;
+    }
+    .hero-stat-item { text-align: center; }
     .hero-photo-badges { flex-direction: column; gap: 8px; }
-    .photo-band { grid-template-columns: 1fr; height: auto; }
-    .photo-band-item { height: 220px; }
-    .stats-inner, .pkg-grid, .services-grid, .why-grid, .steps, .testi-grid, .contact-wrap, .footer-cols, .work-grid { grid-template-columns: 1fr; }
-    .quote-wrap { padding: 30px 22px; }
+    .hero-right { height: 220px; min-height: 220px; }
+
+    /* photo band */
+    .photo-band { grid-template-columns: 1fr; }
+    .photo-band-item { aspect-ratio: unset; height: 220px; }
+    .photo-band-item img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* stats */
+    .stats-inner { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .stat-box-num { font-size: 36px; }
+
+    /* services */
+    .services-grid { grid-template-columns: 1fr; gap: 2px; }
+    .svc-card { aspect-ratio: unset; height: 220px; }
+
+    /* packages: 1 col, featured first via order */
+    .pkg-grid { grid-template-columns: 1fr; gap: 20px; }
+    .pkg-card.featured { transform: none; order: -1; }
+    .pkg-card.featured:hover { transform: none; }
+    .pkg-popular { font-size: 10px; }
+
+    /* why us, steps, testimonials, work */
+    .why-grid,
+    .steps,
+    .testi-grid,
+    .work-grid { grid-template-columns: 1fr; }
+
+    /* work grid images */
+    .work-item { aspect-ratio: unset; height: 220px; }
+
+    /* contact */
+    .contact-wrap { grid-template-columns: 1fr; gap: 36px; }
+
+    /* quote form */
+    .quote-wrap { padding: 28px 18px; }
     .frow { grid-template-columns: 1fr; }
-    .header { padding: 12px 18px; }
-    .footer-bottom { flex-direction: column; text-align: center; }
+    .fg input,
+    .fg select,
+    .fg textarea {
+      font-size: 16px; /* prevents iPhone zoom on focus */
+    }
+
+    /* footer */
+    .footer { padding-bottom: 88px; } /* clear floating WA button */
+    .footer-cols { grid-template-columns: 1fr; gap: 28px; }
+    .footer-bottom { flex-direction: column; text-align: center; gap: 8px; }
+
+    /* floating WA button */
+    .wa-fab {
+      width: 56px; height: 56px;
+      bottom: 16px; right: 16px;
+    }
+    .wa-fab svg { width: 28px; height: 28px; }
+
+    /* section padding tighter on mobile */
+    .sec { padding: 60px 18px; }
+    .quote-sec { padding: 60px 18px; }
   }
 </style>
 </head>
@@ -450,7 +541,7 @@
 </header>
 
 <!-- TICKER -->
-<div class="ticker">
+<div class="ticker" aria-hidden="true">
   <div class="ticker-track">
     <span class="ticker-item">Genuine Solar Panels &nbsp;—</span>
     <span class="ticker-item">No Fake Batteries, Ever &nbsp;—</span>
@@ -458,14 +549,14 @@
     <span class="ticker-item">Full Warranty on Every Job &nbsp;—</span>
     <span class="ticker-item">After-Sales Support &nbsp;—</span>
     <span class="ticker-item">500+ Lagos Homes Powered &nbsp;—</span>
-    <span class="ticker-item">Shop B 354, Alaba International Market &nbsp;—</span>
+    <span class="ticker-item">Alaba — 09031273466 &nbsp;—</span>
     <span class="ticker-item">Genuine Solar Panels &nbsp;—</span>
     <span class="ticker-item">No Fake Batteries, Ever &nbsp;—</span>
     <span class="ticker-item">Installed in 2–3 Days &nbsp;—</span>
     <span class="ticker-item">Full Warranty on Every Job &nbsp;—</span>
     <span class="ticker-item">After-Sales Support &nbsp;—</span>
     <span class="ticker-item">500+ Lagos Homes Powered &nbsp;—</span>
-    <span class="ticker-item">Shop B 354, Alaba International Market &nbsp;—</span>
+    <span class="ticker-item">Alaba — 09031273466 &nbsp;—</span>
   </div>
 </div>
 
