@@ -3,8 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SparkTech Renewable – Solar, Inverter & Electrical | Alaba, Lagos</title>
-<meta name="description" content="Solar installation, inverter & battery sales, house wiring, CCTV. Shop B 354, Alaba International Market, Lagos. Call 09031273466.">
+<title>SparkTech Renewable - Solar, Inverter & Electrical, Alaba Lagos</title>
+<meta name="description" content="Genuine solar, inverter & battery installation in Alaba, Lagos. Installed in 2-3 days. No fake batteries. Call 09031273466.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%230a0a0a'/><text y='78' x='10' font-size='80'>⚡</text></svg>">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="SparkTech Renewable - Solar, Inverter & Electrical, Alaba Lagos">
+<meta property="og:description" content="Genuine solar, inverter & battery installation in Alaba, Lagos. Installed in 2-3 days. No fake batteries. Call 09031273466.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1200">
+<meta property="og:url" content="https://sparktech-cyan.vercel.app/">
+<meta property="og:site_name" content="SparkTech Renewable">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SparkTech Renewable - Solar & Electrical, Alaba Lagos">
+<meta name="twitter:description" content="Genuine solar installation in Lagos. No fake batteries. Call 09031273466.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1200">
 <style>
   :root {
     --black: #0a0a0a;
@@ -18,19 +30,6 @@
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--black); color: var(--white); overflow-x: hidden; }
-
-  /* TOP BAR */
-  .top-bar {
-    background: #0d0d0d;
-    padding: 9px 24px;
-    display: flex; justify-content: space-between; align-items: center;
-    flex-wrap: wrap; gap: 6px;
-    font-size: 12.5px; color: #888;
-    border-bottom: 1px solid #1c1c1c;
-  }
-  .top-bar a { color: var(--green); text-decoration: none; font-weight: 600; }
-  .top-bar a:hover { text-decoration: underline; }
-  .top-bar .sep { margin: 0 10px; color: #333; }
 
   /* HEADER */
   .header {
@@ -410,20 +409,8 @@
 </head>
 <body>
 
-<!-- TOP BAR -->
-<div class="top-bar">
-  <span>Shop B 354, Alaba International Market, Opposite First Bank, Lagos</span>
-  <span>
-    <a href="tel:+2349031273466">09031273466</a>
-    <span class="sep">|</span>
-    <a href="tel:+2349113075871">09113075871</a>
-    <span class="sep">|</span>
-    <a href="mailto:sparktechrenewable@gmail.com">sparktechrenewable@gmail.com</a>
-  </span>
-</div>
-
 <!-- HEADER -->
-<header class="header">
+<header class="header" role="banner">
   <a href="#" class="logo">
     <div class="logo-bolt">⚡</div>
     <div class="logo-text">
@@ -431,7 +418,7 @@
       <small>Renewable Energy</small>
     </div>
   </a>
-  <nav>
+  <nav aria-label="Main navigation">
     <ul>
       <li><a href="#services">Services</a></li>
       <li><a href="#packages">Packages</a></li>
@@ -440,7 +427,7 @@
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
-  <a href="tel:+2349031273466" class="btn btn-green btn-sm">Call Now</a>
+  <a href="tel:+2349031273466" class="btn btn-green btn-sm" aria-label="Call SparkTech on 09031273466">Call Now</a>
 </header>
 
 <!-- TICKER -->
@@ -474,9 +461,9 @@
       Call us today from Alaba Market.
     </p>
     <div class="hero-btns">
-      <a href="tel:+2349031273466" class="btn btn-green">Call Now — 09031273466</a>
-      <a href="https://wa.me/2349031273466?text=Hello SparkTech, I want a quote" target="_blank" rel="noopener noreferrer" class="btn btn-orange">WhatsApp Us</a>
-      <a href="#quote" class="btn btn-ghost">Get Free Quote</a>
+      <a href="tel:+2349031273466" class="btn btn-green" style="font-size:16px; padding:15px 28px;" aria-label="Call SparkTech on 09031273466">Call Now — 09031273466</a>
+      <a href="https://wa.me/2349031273466?text=Hello SparkTech, I want a quote" target="_blank" rel="noopener noreferrer" class="btn btn-orange" style="font-size:16px; padding:15px 28px;" aria-label="Chat with SparkTech on WhatsApp">WhatsApp Us</a>
+      <a href="#quote" class="btn btn-ghost" style="font-size:16px; padding:15px 28px;" aria-label="Scroll to free quote form">Get Free Quote</a>
     </div>
     <div class="hero-stats">
       <div class="hero-stat-item">
@@ -497,6 +484,7 @@
     <img
       src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1200"
       alt="Solar panels installed on a residential roof in Lagos"
+      width="800" height="600"
       loading="eager"
     >
     <div class="hero-right-overlay"></div>
@@ -523,6 +511,7 @@
     <img
       src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1200"
       alt="SparkTech electrician working on solar installation"
+      width="600" height="400"
       loading="lazy"
     >
     <div class="photo-band-label">Our team at work</div>
@@ -530,7 +519,8 @@
   <div class="photo-band-item">
     <img
       src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=1200"
-      alt="Close-up of solar panels"
+      alt="Close-up of genuine solar panels"
+      width="600" height="400"
       loading="lazy"
     >
     <div class="photo-band-label">Genuine solar panels</div>
@@ -538,7 +528,8 @@
   <div class="photo-band-item">
     <img
       src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=1200"
-      alt="Battery and inverter system"
+      alt="Inverter and battery system installed in Lagos home"
+      width="600" height="400"
       loading="lazy"
     >
     <div class="photo-band-label">Real inverter & battery systems</div>
@@ -580,6 +571,7 @@
         <img
           src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"
           alt="Solar panel installation on a Lagos home"
+          width="800" height="600"
           loading="lazy"
         >
         <div class="svc-overlay">
@@ -592,6 +584,7 @@
         <img
           src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=800"
           alt="Inverter and battery system for home"
+          width="800" height="600"
           loading="lazy"
         >
         <div class="svc-overlay">
@@ -604,6 +597,7 @@
         <img
           src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=800"
           alt="Electrician doing house wiring"
+          width="800" height="600"
           loading="lazy"
         >
         <div class="svc-overlay">
@@ -616,6 +610,7 @@
         <img
           src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800"
           alt="Electrician repairing electrical fault"
+          width="800" height="600"
           loading="lazy"
         >
         <div class="svc-overlay">
@@ -628,6 +623,7 @@
         <img
           src="https://images.unsplash.com/photo-1577948000111-9c970dfe3743?w=800"
           alt="CCTV and electrical wiring in Lagos"
+          width="800" height="600"
           loading="lazy"
         >
         <div class="svc-overlay">
@@ -640,6 +636,7 @@
         <img
           src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800"
           alt="Solar panel maintenance check"
+          width="800" height="600"
           loading="lazy"
         >
         <div class="svc-overlay">
@@ -821,22 +818,22 @@
       <form id="quoteForm" onsubmit="submitQuote(event)">
         <div class="frow">
           <div class="fg">
-            <label>Your Name</label>
-            <input type="text" id="q_name" placeholder="e.g. Emeka Okafor" required>
+            <label for="q_name">Your Name</label>
+            <input type="text" id="q_name" name="name" placeholder="e.g. Emeka Okafor" required autocomplete="name">
           </div>
           <div class="fg">
-            <label>Phone Number</label>
-            <input type="tel" id="q_phone" placeholder="e.g. 08012345678" required>
+            <label for="q_phone">Phone Number</label>
+            <input type="tel" id="q_phone" name="phone" placeholder="e.g. 08012345678" required autocomplete="tel">
           </div>
         </div>
         <div class="fg">
-          <label>Your Location / Area</label>
-          <input type="text" id="q_location" placeholder="e.g. Festac, Surulere, Ikeja..." required>
+          <label for="q_location">Your Location / Area</label>
+          <input type="text" id="q_location" name="location" placeholder="e.g. Festac, Surulere, Ikeja..." required>
         </div>
         <div class="frow">
           <div class="fg">
-            <label>Package You're Looking At</label>
-            <select id="q_package">
+            <label for="q_package">Package You're Looking At</label>
+            <select id="q_package" name="package">
               <option value="Not sure — need advice">Not sure yet — need advice</option>
               <option value="1.5KVA Basic Package">1.5KVA Basic — Lights, fans, TV</option>
               <option value="3.5KVA Family Package">3.5KVA Family — Fridge, pump, full home</option>
@@ -844,8 +841,8 @@
             </select>
           </div>
           <div class="fg">
-            <label>Property Type</label>
-            <select id="q_type">
+            <label for="q_type">Property Type</label>
+            <select id="q_type" name="type">
               <option value="Residential home">Residential Home</option>
               <option value="Business or shop">Business / Shop</option>
               <option value="Office">Office</option>
@@ -854,10 +851,10 @@
           </div>
         </div>
         <div class="fg">
-          <label>Key Appliances to Power (optional)</label>
-          <textarea id="q_appliances" placeholder="e.g. 1 AC, fridge, 10 bulbs, water pump, TV..."></textarea>
+          <label for="q_appliances">Key Appliances to Power (optional)</label>
+          <textarea id="q_appliances" name="appliances" placeholder="e.g. 1 AC, fridge, 10 bulbs, water pump, TV..."></textarea>
         </div>
-        <button type="submit" class="btn btn-green" style="width:100%; padding:16px; font-size:15px; border-radius:8px; margin-top:4px;">
+        <button type="submit" class="btn btn-green" style="width:100%; padding:16px; font-size:15px; border-radius:8px; margin-top:4px;" aria-label="Submit quote request via WhatsApp">
           Send Quote Request on WhatsApp
         </button>
       </form>
@@ -979,14 +976,20 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2024 SparkTech Renewable. Shop B 354, Alaba International Market, Opposite First Bank, Lagos.</p>
-      <p>Built by <a href="#" title="Voltariq Studio">Seyi — Voltariq Studio</a></p>
+      <p>© 2026 SparkTech Renewable. Shop B 354, Alaba International Market, Opposite First Bank, Lagos. Built by <a href="#" title="Voltariq Studio">Seyi — Voltariq Studio</a>.</p>
+      <p>
+        <a href="#services">Services</a>
+        <span style="margin:0 8px; color:#333;">|</span>
+        <a href="#packages">Packages</a>
+        <span style="margin:0 8px; color:#333;">|</span>
+        <a href="#contact">Contact</a>
+      </p>
     </div>
   </div>
 </footer>
 
 <!-- FLOATING WHATSAPP -->
-<a href="https://wa.me/2349031273466?text=Hello SparkTech, I want a quote" target="_blank" rel="noopener noreferrer" class="wa-fab" aria-label="Chat on WhatsApp">
+<a href="https://wa.me/2349031273466?text=Hello SparkTech, I want a quote" target="_blank" rel="noopener noreferrer" class="wa-fab" aria-label="Chat with SparkTech on WhatsApp — 09031273466">
   <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
     <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
   </svg>
